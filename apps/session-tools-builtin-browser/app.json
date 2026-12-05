@@ -1,0 +1,13 @@
+{
+  "id": "session-tools-builtin-browser",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "page",
+  "provider": "penguin",
+  "title": "Browser",
+  "titleZh": "内置浏览器",
+  "description": "Find browser resources and resume their sessions.",
+  "descriptionZh": "浏览项目内的浏览器资源，继续已有会话。",
+  "key": "system_agent/session-tools-builtin-browser",
+  "path": "/session-tools/builtin-browser"
+}

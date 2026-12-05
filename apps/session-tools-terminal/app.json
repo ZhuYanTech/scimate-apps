@@ -1,0 +1,13 @@
+{
+  "id": "session-tools-terminal",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "page",
+  "provider": "penguin",
+  "title": "Terminal",
+  "titleZh": "命令行终端",
+  "description": "Find project terminals and return to their sessions.",
+  "descriptionZh": "查看项目的终端目录，返回对应的会话。",
+  "key": "system_agent/session-tools-terminal",
+  "path": "/session-tools/terminal"
+}

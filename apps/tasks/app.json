@@ -1,0 +1,13 @@
+{
+  "id": "tasks",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "page",
+  "provider": "penguin",
+  "title": "Task Manager",
+  "titleZh": "任务管理器",
+  "description": "Inspect running sessions, processes and their resource usage.",
+  "descriptionZh": "查看正在运行的会话、进程及其资源用量。",
+  "key": "system_agent/tasks",
+  "path": "/tasks"
+}

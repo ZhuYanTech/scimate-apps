@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-session-tools-terminal",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Find project terminals and return to their sessions.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/session-tools-terminal"
+  },
+  "private": true
+}

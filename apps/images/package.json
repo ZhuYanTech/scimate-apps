@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-images",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Generate and edit images with your agent.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/images"
+  },
+  "private": true
+}

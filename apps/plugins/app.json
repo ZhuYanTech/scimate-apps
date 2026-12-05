@@ -1,0 +1,14 @@
+{
+  "id": "plugins",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "adapter",
+  "provider": "penguin",
+  "title": "Plugin Management",
+  "titleZh": "插件管理",
+  "description": "Browse plugins and add skills and workbenches to agents.",
+  "descriptionZh": "浏览插件市场，为智能体添加技能和工作台。",
+  "key": "system_agent/plugins",
+  "path": "/plugins",
+  "target": "/apps?tab=plugins"
+}

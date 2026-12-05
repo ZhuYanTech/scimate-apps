@@ -1,0 +1,12 @@
+{
+  "id": "slides",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "workbench",
+  "provider": "penguin",
+  "title": "AI Slides",
+  "titleZh": "AI PPT",
+  "description": "Create, edit and present slides with your agent.",
+  "descriptionZh": "和智能体一起创建、编辑和演示幻灯片。",
+  "key": "default_agent/slides"
+}

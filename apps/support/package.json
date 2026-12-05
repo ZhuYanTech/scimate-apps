@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-support",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Look up product guidance and follow up on support questions.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/support"
+  },
+  "private": true
+}

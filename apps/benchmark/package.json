@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-benchmark",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Manage evaluations and compare agent performance across runs.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/benchmark"
+  },
+  "private": true
+}

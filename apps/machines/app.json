@@ -1,0 +1,13 @@
+{
+  "id": "machines",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "page",
+  "provider": "penguin",
+  "title": "Machines",
+  "titleZh": "机器管理",
+  "description": "Connect remote machines and inspect their available resources.",
+  "descriptionZh": "连接远程机器，查看连接状态与可用资源。",
+  "key": "system_agent/machines",
+  "path": "/machines"
+}

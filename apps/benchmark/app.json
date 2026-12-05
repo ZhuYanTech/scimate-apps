@@ -1,0 +1,13 @@
+{
+  "id": "benchmark",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "workbench",
+  "provider": "penguin",
+  "title": "Self-Evolution Workbench",
+  "titleZh": "自进化工作台",
+  "description": "Manage evaluations and compare agent performance across runs.",
+  "descriptionZh": "管理评测任务，比较智能体在不同运行中的表现。",
+  "key": "default_agent/benchmark",
+  "path": "/benchmark"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "images",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "workbench",
+  "provider": "penguin",
+  "title": "Image Studio",
+  "titleZh": "图像工作室",
+  "description": "Generate and edit images with your agent.",
+  "descriptionZh": "与智能体协作生成和编辑项目图像。",
+  "key": "default_agent/images"
+}

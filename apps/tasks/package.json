@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-tasks",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Inspect running sessions, processes and their resource usage.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/tasks"
+  },
+  "private": true
+}

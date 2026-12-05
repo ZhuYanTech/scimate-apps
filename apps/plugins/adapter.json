@@ -1,0 +1,5 @@
+{
+  "target": "/apps?tab=plugins",
+  "legacySection": "pluginTab",
+  "legacyWindow": "system_agent/plugins"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "usage",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "page",
+  "provider": "penguin",
+  "title": "Cost Center",
+  "titleZh": "成本中心",
+  "description": "Inspect project usage, model costs and errors.",
+  "descriptionZh": "按项目查看模型用量、成本与异常记录。",
+  "key": "system_agent/usage",
+  "path": "/usage"
+}

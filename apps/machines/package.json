@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-machines",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Connect remote machines and inspect their available resources.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/machines"
+  },
+  "private": true
+}

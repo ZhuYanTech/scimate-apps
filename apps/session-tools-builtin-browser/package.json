@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-session-tools-builtin-browser",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Find browser resources and resume their sessions.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/session-tools-builtin-browser"
+  },
+  "private": true
+}

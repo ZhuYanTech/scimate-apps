@@ -1,0 +1,81 @@
+name: Publish SciMate applications
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+concurrency:
+  group: app-publication
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require a protected release tag
+        env:
+          REF_PROTECTED: ${{ github.ref_protected }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          test "$REF_PROTECTED" = true
+          [[ "$REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+      - run: npm install --global npm@11.20.0 --ignore-scripts
+      - run: npm ci --ignore-scripts
+      - run: npm ci --prefix apps/research-pm --ignore-scripts
+      - run: npm run build:system
+      - run: npm --prefix apps/research-pm run build
+      - run: npm --prefix apps/research-pm run pack:app
+      - run: node scripts/prepare-release.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: app-release
+          path: dist/release
+          if-no-files-found: error
+
+  npm:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: app-npm-release
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+          registry-url: 'https://registry.npmjs.org'
+      - run: npm install --global npm@11.20.0 --ignore-scripts
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: app-release
+          path: dist/release
+      - run: node scripts/verify-publish-release.mjs dist/release dist/pages --publish
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: dist/pages
+
+  pages:
+    needs: npm
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e

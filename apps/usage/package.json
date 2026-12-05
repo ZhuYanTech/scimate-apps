@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-usage",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Inspect project usage, model costs and errors.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/usage"
+  },
+  "private": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "models",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "page",
+  "provider": "penguin",
+  "title": "Models",
+  "titleZh": "模型库",
+  "description": "Browse models, providers and their configuration.",
+  "descriptionZh": "查看模型、提供方及可用配置。",
+  "key": "system_agent/models",
+  "path": "/models"
+}

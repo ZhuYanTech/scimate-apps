@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-models",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Browse models, providers and their configuration.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/models"
+  },
+  "private": true
+}

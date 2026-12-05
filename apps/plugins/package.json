@@ -1,0 +1,12 @@
+{
+  "name": "@zhuyan-tech/scimate-app-plugins",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Browse plugins and add skills and workbenches to agents.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuYanTech/scimate-apps.git",
+    "directory": "apps/plugins"
+  },
+  "private": true
+}

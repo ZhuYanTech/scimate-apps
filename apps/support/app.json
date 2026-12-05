@@ -1,0 +1,12 @@
+{
+  "id": "support",
+  "version": "0.1.0",
+  "hostApi": 1,
+  "kind": "workbench",
+  "provider": "penguin",
+  "title": "Support Desk",
+  "titleZh": "客服工作台",
+  "description": "Look up product guidance and follow up on support questions.",
+  "descriptionZh": "查询产品用法，在客服工作台跟进问题。",
+  "key": "penguin_support/support"
+}
