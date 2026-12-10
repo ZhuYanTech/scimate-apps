@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "research-pm",
+      "package": "@zhuyan-tech/scimate-app-research-pm",
+      "version": "0.1.1",
+      "hostApi": 1,
+      "provider": "zhuyantech",
+      "title": "Research projects",
+      "titleZh": "科研项目",
+      "description": "Plan research questions, assign tasks and track milestone deliverables by project stage.",
+      "descriptionZh": "按研究阶段维护方案、指派任务，追踪里程碑交付物与产出。",
+      "integrity": "sha512-PlHe1AeDi2sQ887/AL6jI0gYQA08LUPUa8/T9XBv+9fxCcDmMdFDS6iPzYTPds0C02o8JaO0HQnBjvkAAv20Jg=="
+    }
+  ],
+  "systemApps": []
+}

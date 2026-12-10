@@ -35,12 +35,11 @@ jobs:
         with:
           node-version: '24.22.3'
       - run: npm install --global npm@11.20.0 --ignore-scripts
-      - run: npm ci --ignore-scripts
       - run: npm ci --prefix apps/research-pm --ignore-scripts
-      - run: npm run build:system
       - run: npm --prefix apps/research-pm run build
       - run: npm --prefix apps/research-pm run pack:app
-      - run: node scripts/prepare-release.mjs
+      - run: node scripts/prepare-release.mjs dist --research-only
+      - run: cmp catalog/v1/catalog.json dist/release/manifest.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: app-release

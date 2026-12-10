@@ -88,7 +88,7 @@ export function RecordRow({
           ))}
         {item.type === "output" && (
           <time dateTime={item.updatedAt}>
-            {t.updated} · {dateLabel(item.updatedAt, locale)}
+            {t.updated} · {dateLabel(item.updatedAt, locale, true)}
           </time>
         )}
         {item.link && (
