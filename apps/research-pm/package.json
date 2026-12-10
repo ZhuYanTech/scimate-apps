@@ -1,6 +1,6 @@
 {
   "name": "@zhuyan-tech/scimate-app-research-pm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Build the standalone Research Projects app for Zhuyan SciMate.",
   "type": "module",

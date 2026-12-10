@@ -4,7 +4,8 @@ import { basename, join, resolve } from "node:path";
 
 const base = resolve(process.argv[2] ?? "dist", "release");
 await mkdir(join(base, "packages"), { recursive: true });
-const ids = (await readdir("apps")).sort();
+const researchOnly = process.argv[3] === "--research-only";
+const ids = researchOnly ? ["research-pm"] : (await readdir("apps")).sort();
 const list = { schemaVersion: 1, apps: [], systemApps: [] };
 for (const id of ids) {
   const app = JSON.parse(await readFile(join("apps", id, "app.json"), "utf8"));
@@ -26,5 +27,6 @@ for (const id of ids) {
   });
   await copyFile(path, join(base, "packages", basename(filename)));
 }
-if (list.apps.length !== 1 || list.systemApps.length !== 11) throw Error("Release is missing an application.");
+if (list.apps.length !== 1 || list.systemApps.length !== (researchOnly ? 0 : 11))
+  throw Error("Release does not match the selected applications.");
 await writeFile(join(base, "manifest.json"), JSON.stringify(list, null, 2) + "\n");

@@ -7,7 +7,10 @@ import { setTimeout } from "node:timers/promises";
 const root = resolve(process.argv[2] ?? "dist/release");
 const output = resolve(process.argv[3] ?? "dist/pages");
 const publish = process.argv.includes("--publish");
-const catalog = JSON.parse(await readFile(join(root, "manifest.json"), "utf8"));
+const manifest = await readFile(join(root, "manifest.json"), "utf8");
+if (manifest !== await readFile(new URL("../catalog/v1/catalog.json", import.meta.url), "utf8"))
+  throw Error("Built catalog differs from the reviewed publication list.");
+const catalog = JSON.parse(manifest);
 const registry = "https://registry.npmjs.org/";
 const sha = (bytes) => "sha512-" + createHash("sha512").update(bytes).digest("base64");
 
