@@ -35,4 +35,4 @@ node scripts/prepare-release.mjs
 
 ## 许可
 
-科研项目的第一方源码与品牌资产保留 ZhuYanTech 权利。Penguin 系统应用保留 Apache-2.0 与随附第三方声明。评测工作台的上游固定版本为 Penguin RSI Platform 0.2.1，其他 Penguin 应用来自 PenguinHarness 0.2.21。见各应用目录内的许可证。
+ZhuYan 铸衍保留科研项目应用的第一方源码与品牌资产的权利。Penguin 系统应用保留 Apache-2.0 与随附第三方声明。评测工作台的上游固定版本为 Penguin RSI Platform 0.2.1，其他 Penguin 应用来自 PenguinHarness 0.2.21。见各应用目录内的许可证。

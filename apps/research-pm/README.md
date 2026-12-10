@@ -14,4 +14,4 @@ npm run pack:app
 
 运行 ID 为 `research-pm`，应用接口版本为 1。宿主使用 `research.sqlite` 的 `boards` 表，迁移支持通过完整 ZIP 散列验证的旧 1.1.3 和 1.1.4。旧应用包的 npm 发行与旧目录保持原有版本。
 
-应用和品牌图标由 ZhuYanTech 管理。上游 UI 的 Apache-2.0 与构建依赖的许可见 [第三方声明](THIRD-PARTY-NOTICES.md)。
+应用和品牌图标由 ZhuYan 铸衍管理。上游 UI 的 Apache-2.0 与构建依赖的许可见 [第三方声明](THIRD-PARTY-NOTICES.md)。
